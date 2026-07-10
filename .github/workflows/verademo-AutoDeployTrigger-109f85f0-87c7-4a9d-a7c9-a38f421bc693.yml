@@ -42,7 +42,7 @@ jobs:
           registryPassword: ${{ secrets.VERADEMO_REGISTRY_PASSWORD }}
           containerAppName: verademo
           resourceGroup: dingo-verademo
-          imageToBuild: default/[parameters('containerAppName')]:${{ github.sha }}
+          imageToBuild: default/default #[parameters('containerAppName')]:${{ github.sha }}
           _buildArgumentsKey_: |
             _buildArgumentsValues_
 
